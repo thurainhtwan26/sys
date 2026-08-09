@@ -13,7 +13,7 @@
 
     String[] courses = {"Computer Science", "Mathematics", "Physics", "Chemistry", "Biology", "Engineering", "Business", "Arts"};
     int[] years = {1, 2, 3, 4};
-    String[] yearLabels = {"Year 1 (Freshman)", "Year 2 (Sophomore)", "Year 3 (Junior)", "Year 4 (Senior)"};
+    String[] yearLabels = {"Year 1 (1sth)", "Year 2 (Sophomore)", "Year 3 (Junior)", "Year 4 (Senior)"};
 %>
 <!DOCTYPE html>
 <html lang="en">
